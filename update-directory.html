@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Civic Help - Update Directory</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+body > header {
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    font-size: 16px;
+}
+button {
+    background-color: #1f4e79;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #163a5a;
+}
+fieldset {
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+legend {
+    font-weight: bold;
+    color: #1f4e79;
+}
+#intake-workflow {
+    background-color: white;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+.back-button {
+    display: inline-block;
+    background-color: #1f4e79;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+.back-button:hover {
+    background-color: #163a5a;
+}
+body > footer {
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Civic Help: Update Directory</h1>
+    <p>Suggest a Resource or Update Details</p>
+</header>
+
+<section id="intake-workflow">
+
+    <h2>Suggest a Resource or Update Details</h2>
+
+    <p>Are you a public service provider? Use this form to submit a new request.</p>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Organisation Information</legend>
+
+            <label for="input-org-name">Organisation Name:</label>
+            <input type="text" id="input-org-name" name="org-name" placeholder="Legal-Aid Office" required>
+
+            <label for="input-org-category">Primary Focus Category:</label>
+            <select id="input-org-category" name="org-category" required>
+                <option value="">Select a Category</option>
+                <option value="housing">Housing &amp; Tenant Rights</option>
+                <option value="employment">Employment &amp; Labor</option>
+                <option value="family">Family Law</option>
+                <option value="immigration">Immigration Services</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Eligibility &amp; Logistics</legend>
+
+            <label for="text-eligibility">Eligibility Guidelines:</label>
+            <textarea id="text-eligibility" name="eligibility" rows="4" placeholder="Detail" required></textarea>
+
+            <label for="input-location">Physical Office Address:</label>
+            <input type="text" id="input-location" name="location" placeholder="Office address" required>
+
+            <label for="input-contact">Contact Details:</label>
+            <input type="text" id="input-contact" name="contact" placeholder="Phone or email" required>
+
+            <label for="input-website">Official Website URL:</label>
+            <input type="url" id="input-website" name="website" placeholder="https://example.com">
+        </fieldset>
+
+        <div class="form-actions">
+            <button type="submit">Submit Listing for Verification</button>
+        </div>
+
+    </form>
+
+    <br>
+
+    <a href="index.html" class="back-button">← Back to Directory</a>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 CivicHelp</p>
+</footer>
+
+</body>
+</html>

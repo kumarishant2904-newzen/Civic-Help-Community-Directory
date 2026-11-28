@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Civic Help - Community Legal and Services Directory</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #1f4e79;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #163a5a;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 25px auto;
+            padding: 20px;
+        }
+
+        .search-box {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        select {
+            padding: 10px;
+            width: 65%;
+            max-width: 350px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        button {
+            background-color: #1f4e79;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 8px;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background-color: #163a5a;
+        }
+
+        .directory-section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+        }
+
+        .directory-section h2 {
+            color: #1f4e79;
+            border-bottom: 2px solid #1f4e79;
+            padding-bottom: 8px;
+        }
+
+        .resource-card {
+            background-color: #f8fafc;
+            padding: 15px;
+            margin-top: 15px;
+            border-left: 4px solid #1f4e79;
+            border-radius: 5px;
+        }
+
+        .resource-card h3 {
+            color: #1f4e79;
+            margin-top: 0;
+        }
+
+        .resource-card a {
+            color: #1f4e79;
+            word-break: break-word;
+        }
+
+        .update-button {
+            text-align: center;
+            margin: 25px 0;
+        }
+
+        .update-button a {
+            display: inline-block;
+            background-color: #1f4e79;
+            color: white;
+            text-decoration: none;
+            padding: 12px 22px;
+            border-radius: 5px;
+        }
+
+        .update-button a:hover {
+            background-color: #163a5a;
+        }
+
+        footer {
+            background-color: #1f4e79;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            select {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Civic Help</h1>
+    <p>Community Legal and Services Directory</p>
+    <p>Find local support and essential community services in Jalandhar.</p>
+</header>
+
+<nav>
+    <a href="#housing-section">Housing</a>
+    <a href="#employment-section">Employment</a>
+    <a href="#immigration-section">Immigration</a>
+    <a href="#family-section">Family</a>
+</nav>
+
+<div class="container">
+
+    <div class="search-box">
+        <h2>Find Community Resources</h2>
+
+        <label for="category">Select a Category:</label>
+        <br><br>
+
+        <select id="category">
+            <option value="#directory-listings">All Categories</option>
+            <option value="#housing-section">Housing</option>
+            <option value="#employment-section">Employment</option>
+            <option value="#immigration-section">Immigration</option>
+            <option value="#family-section">Family</option>
+        </select>
+
+        <button onclick="searchDirectory()">Search Directory</button>
+    </div>
+
+    <div id="directory-listings">
+
+        <!-- Housing Section -->
+        <section class="directory-section" id="housing-section">
+            <h2>Housing Support</h2>
+
+            <div class="resource-card">
+                <h3>District Legal Services Authority (DLSA), Jalandhar</h3>
+
+                <p><strong>Service:</strong> Free legal aid and guidance for eligible individuals, including assistance with general legal issues.</p>
+
+                <p><strong>Address:</strong> New Judicial Court Complex, Jalandhar, Punjab 144001, India.</p>
+
+                <p><strong>Contact:</strong> 0181-4507208 / Toll-Free: 1968</p>
+
+                <p><strong>Email:</strong>
+                    <a href="mailto:dlsa.jal@pulsa.gov.in">
+                        dlsa.jal@pulsa.gov.in
+                    </a>
+                </p>
+
+                <p><strong>Website:</strong>
+                    <a href="https://jalandhar.dcourts.gov.in/" target="_blank">
+                        District Court Jalandhar
+                    </a>
+                </p>
+
+                <p><em>Note: DLSA provides general legal aid; contact them to confirm whether your housing or tenancy issue is covered.</em></p>
+            </div>
+        </section>
+
+        <!-- Employment Section -->
+        <section class="directory-section" id="employment-section">
+            <h2>Employment Support</h2>
+
+            <div class="resource-card">
+                <h3>Assistant Labour Commissioner, Jalandhar</h3>
+
+                <p><strong>Service:</strong> Guidance regarding labour-related issues, employee rights and workplace complaints.</p>
+
+                <p><strong>Address:</strong> Room 312, Third Floor, District Administrative Complex, Ladowali Road, Jalandhar, Punjab 144001, India.</p>
+
+                <p><strong>Contact:</strong> 0181-2223960</p>
+
+                <p><strong>Website:</strong>
+                    <a href="https://pblabour.gov.in/" target="_blank">
+                        Punjab Labour Department
+                    </a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Immigration Section -->
+        <section class="directory-section" id="immigration-section">
+            <h2>Immigration Support</h2>
+
+            <div class="resource-card">
+                <h3>The Immigration Lounge, Jalandhar</h3>
+
+                <p><strong>Service:</strong> Private immigration consultancy offering guidance related to study-abroad and immigration services.</p>
+
+                <p><strong>Address:</strong> 2nd Floor, 261, Above Passport Seva Kendra, Near Guru Nanak Mission Chowk, Lajpat Nagar, Jalandhar, Punjab 144001, India.</p>
+
+                <p><strong>Contact:</strong> +91 99881 61161</p>
+
+                <p><strong>Website:</strong>
+                    <a href="https://theimmigrationlounge.com/" target="_blank">
+                        The Immigration Lounge
+                    </a>
+                </p>
+
+                <p><em>Note: This is a private consultancy, not a government immigration office. Verify services, fees and credentials before proceeding.</em></p>
+            </div>
+        </section>
+
+        <!-- Family Section -->
+        <section class="directory-section" id="family-section">
+            <h2>Family Support</h2>
+
+            <div class="resource-card">
+                <h3>Family Court, District Court Jalandhar</h3>
+
+                <p><strong>Service:</strong> Handles family-related legal matters such as divorce, maintenance and other family disputes.</p>
+
+                <p><strong>Address:</strong> New Judicial Court Complex, Jalandhar, Punjab 144001, India.</p>
+
+                <p><strong>Location:</strong> Principal Judge, Family Court, Room 401, Fourth Floor.</p>
+
+                <p><strong>Contact:</strong> District & Sessions Court: 0181-2458384</p>
+
+                <p><strong>Website:</strong>
+                    <a href="https://jalandhar.dcourts.gov.in/" target="_blank">
+                        District Court Jalandhar
+                    </a>
+                </p>
+            </div>
+        </section>
+
+    </div>
+
+    <div class="update-button">
+        <a href="update-directory.html">Update Directory</a>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Civic Help | Community Legal and Services Directory</p>
+</footer>
+
+<script>
+    function searchDirectory() {
+        const category = document.getElementById("category").value;
+        const section = document.querySelector(category);
+
+        if (section) {
+            section.scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+    }
+</script>
+
+</body>
+</html>
+
+
